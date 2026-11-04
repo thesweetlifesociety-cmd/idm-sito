@@ -124,7 +124,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 }
 
 /* hero di pagina interna (più basso) */
-.hero--interna{min-height:min(52vh,460px)}
+.hero--interna{min-height:min(52vh,460px);grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.hero--interna .hero__testo{justify-content:center}
 @media (max-width:860px){.hero--interna .hero__super{height:180px}}
 
 /* ---------- griglie ---------- */
@@ -228,6 +229,15 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .canale h3{font-size:1.35rem;font-weight:400}
 .canale .dato{font-family:var(--sans);font-weight:400;user-select:all;word-break:break-word}
 .copia{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* recapiti (contatti) */
+.recapiti{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+@media (max-width:860px){.recapiti{grid-template-columns:1fr}}
+.recapito{display:grid;gap:14px;padding:26px 0 0;border-top:2px solid var(--oro);align-content:start}
+.recapito__dato{font-family:var(--serif);font-weight:300;font-size:clamp(1.6rem,2.3vw,2.1rem);line-height:1.15;user-select:all;word-break:break-word}
+.recapito__azioni{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:.85rem}
+.recapito .copia{font-family:var(--sans);font-weight:500;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid var(--blu);padding:.5em .9em}
+.recapito .copia:hover{background:var(--blu);color:var(--carta)}
 
 /* avviso interno (da completare) */
 .avviso{font-family:var(--sans);font-size:.78rem;font-weight:400;letter-spacing:.02em;border:1px dashed var(--oro);padding:10px 14px;display:inline-block;color:var(--oro);background:transparent}
