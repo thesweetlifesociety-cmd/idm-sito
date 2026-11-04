@@ -90,12 +90,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .burger{display:none;background:none;border:1px solid var(--blu);color:var(--blu);font-family:var(--sans);font-weight:500;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;padding:.6em .9em;cursor:pointer}
 @media (max-width:860px){
   .burger{display:inline-block}
-  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--blu);border-bottom:1px solid var(--oro);flex-direction:column;align-items:flex-start;gap:0;padding:12px var(--gutter-r) 28px var(--gutter-l)}
-  .nav a{color:var(--oro-testo)}
-  .nav a:hover,.nav a[aria-current="page"]{border-bottom-color:var(--oro)}
-  .nav a.nav__cta{color:var(--blu);background:var(--oro);border-color:var(--oro)}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--oro);border-bottom:1px solid var(--blu);flex-direction:column;align-items:flex-start;gap:0;padding:12px var(--gutter-r) 28px var(--gutter-l)}
+  .nav a{color:var(--blu)}
+  .nav a:hover,.nav a[aria-current="page"]{border-bottom-color:var(--blu)}
+  .nav a.nav__cta{color:var(--oro);background:var(--blu);border-color:var(--blu)}
   .nav.aperto{display:flex}
-  .nav a{padding:.85em 0;font-size:1.15rem;font-family:var(--serif);font-weight:300;width:100%;border-bottom:1px solid rgba(183,139,32,.35)}
+  .nav a{padding:.85em 0;font-size:1.15rem;font-family:var(--serif);font-weight:300;width:100%;border-bottom:1px solid rgba(16,6,159,.3)}
   .nav a.nav__cta{margin-top:18px;width:auto;font-family:var(--sans);font-size:.78rem;padding:.9em 1.3em}
   .testata__logo img{height:40px}
 }
@@ -209,6 +209,22 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .tessera__card .titolo{font-family:var(--serif);font-weight:300;color:var(--oro);font-size:clamp(1.2rem,2.8vw,1.9rem);line-height:1.1}
 .prezzo{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,4vw,3.4rem);line-height:1}
 .prezzo small{font-family:var(--sans);font-weight:400;font-size:.9rem;letter-spacing:.02em;display:block;margin-top:4px}
+
+/* quota associativa */
+.quota{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);border:1px solid var(--oro);background:var(--bianco)}
+.quota__prezzo{background:var(--blu);color:var(--oro-testo);padding:clamp(28px,4vw,52px);display:grid;gap:10px;align-content:start}
+.quota__prezzo .occhiello{color:var(--oro)}
+.quota__cifra{font-family:var(--serif);font-weight:300;font-size:clamp(5rem,10vw,8.5rem);line-height:.9;color:var(--oro);font-variant-numeric:tabular-nums;display:flex;align-items:flex-start;gap:.08em}
+.quota__euro{font-size:.4em;line-height:1;padding-top:.28em}
+.quota__nota{font-family:var(--sans);font-weight:400;font-size:.9rem;color:var(--oro-testo);padding-bottom:14px;border-bottom:1px solid rgba(183,139,32,.45);margin-bottom:16px}
+.quota__prezzo .btn--pieno{background:var(--oro);color:var(--blu);border-color:var(--oro)}
+.quota__prezzo .btn--pieno:hover{background:transparent;color:var(--oro-testo)}
+.quota__lista{padding:clamp(28px,4vw,52px);display:grid;gap:18px;align-content:start}
+.quota__lista ul{display:grid;gap:0}
+.quota__lista li{padding:14px 0;border-bottom:1px solid rgba(183,139,32,.45);display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:1.02rem}
+.quota__lista li::before{content:"";width:9px;height:9px;background:var(--oro);margin-top:.55em;justify-self:center}
+.quota__lista li:last-child{border-bottom:0}
+@media (max-width:860px){.quota{grid-template-columns:1fr}}
 
 /* modulo newsletter */
 .modulo{display:grid;gap:12px;max-width:520px}
