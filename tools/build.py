@@ -540,6 +540,8 @@ PAGES = {
     'contatti.html': ('Contatti · Istituto delle Motivazioni', "Segreteria, assistenza tecnica, email e canali dell'Istituto delle Motivazioni APS ETS.", CONTATTI),
 }
 
+SEARCH = '\n<meta name="claude:search" content="Sito dell\'Istituto delle Motivazioni, associazione di promozione sociale di Torino dedicata alla formazione e alla crescita personale. Si sfogliano seminari e corsi, la storia e le persone dell\'Istituto, lo statuto e come diventare soci. Pagine blu e crema con dettagli oro e il grande simbolo IdM.">'
+
 def pagina(fn, title, desc, body):
     return f'''<!doctype html>
 <html lang="it">
@@ -547,7 +549,7 @@ def pagina(fn, title, desc, body):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
-<meta name="description" content="{desc}">
+<meta name="description" content="{desc}">{SEARCH if fn == "index.html" else ""}
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" type="image/svg+xml" href="assets/simbolo-colore.svg">
 {FONTS}
