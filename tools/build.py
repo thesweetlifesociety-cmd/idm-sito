@@ -13,7 +13,7 @@ VER = time.strftime('%Y%m%d%H%M')
 
 # ---------------------------------------------------------------- dati
 EMAIL = 'idm@idm-to.it'
-ANGELO = ('Angelo Salvioli', '+39 393 148 7176', '+393931487176')
+ANGELO = ('Angelo Salvioli', '+39 339 384 4458', '+393393844458')
 VINCENZO = ('Vincenzo Orazio Pica', '+39 338 608 2787', '+393386082787')
 WHATSAPP = 'https://chat.whatsapp.com/BFIzZJOwCZnEYe1JEfon4Q'
 FACEBOOK = 'https://www.facebook.com/IstitutoDelleMotivazioniAPSETS'
@@ -156,7 +156,7 @@ def quota_block(cta):
       <li>Accesso a corsi, seminari ed eventi riservati ai soci</li>
       <li>Una comunità attiva, dal vivo a Torino e online</li>
       <li>Aggiornamenti sulle attività dell'Istituto</li>
-      <li>Partecipazione alla vita associativa, secondo lo <a href="statuto.html">statuto</a></li>
+      <li><span>Partecipazione alla vita associativa, secondo lo <a href="statuto.html">statuto</a></span></li>
     </ul>
   </div>
 </div>'''
@@ -189,7 +189,7 @@ HOME = f'''<section class="copertina hero-centro">
   <div class="wrap due" style="grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center">
     <figure class="foto-segnaposto"><img src="assets/simbolo-colore.svg" alt="" width="64" height="63"><figcaption>Foto storica dell'Istituto<small>in arrivo</small></figcaption></figure>
     <div class="testo lead">
-      <h2 class="t-1" style="margin-bottom:26px">Da oltre quarant'anni, a Torino, un luogo dove imparare a scegliere.</h2>
+      <h2 class="t-1" style="margin-bottom:26px">Da oltre cinquant'anni, a Torino, un luogo dove imparare a scegliere.</h2>
       <p>L'Istituto delle Motivazioni è un'associazione di promozione sociale dedicata alla crescita personale. Organizza seminari di formazione dinamica, corsi sulla comunicazione ed esperienze che trasformano il modo in cui pensiamo, decidiamo e stiamo in relazione con gli altri.</p>
       <p>Non diciamo che cosa si deve fare per vivere al meglio, ma come si può realizzare un desiderio valido: con strumenti di conoscenza, esercizio e una comunità che accompagna.</p>
       <p style="margin-top:14px">{avviso('Testo nuovo in arrivo da Davide e Lorena')}</p>
@@ -312,14 +312,14 @@ def persona():
       </article>'''
 
 CHISIAMO = hero_interna('Chi siamo', 'Un istituto, una comunità',
-    "A Torino da oltre quarant'anni. Un'associazione di promozione sociale, apartitica e aconfessionale, che si regge sul volontariato dei soci.") + f'''
+    "A Torino da oltre cinquant'anni. Un'associazione di promozione sociale, apartitica e aconfessionale, che si regge sul volontariato dei soci.") + f'''
 <section class="pagina ampia">
   <div class="wrap due" style="grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center">
     <div class="pannello"><img src="assets/supergrafica-oro.svg" alt=""><p class="firma">Istituto delle<br>Motivazioni<small>APS ETS</small></p></div>
     <div class="testo lead">
       <span class="occhiello">La storia</span><h2 class="t-1" style="margin:14px 0 26px">Un patrimonio costruito con le persone</h2>
       <p>L'Istituto delle Motivazioni nasce a Torino come luogo di studio e addestramento sulle filosofie dell'automotivazione che hanno segnato la nostra cultura: da Napoleon Hill a Stephen R. Covey, da Og Mandino a Omraam Mikhaël Aïvanhov.</p>
-      <p>In oltre quarant'anni di attività migliaia di persone hanno partecipato ai seminari di Formazione Dinamica e ai percorsi esperienziali. Molte sono rimaste: la comunità dei soci è ciò che l'Istituto ha di più prezioso, e continua a crescere attraverso incontri, seminari e relazioni.</p>
+      <p>In oltre cinquant'anni di attività migliaia di persone hanno partecipato ai seminari di Formazione Dinamica e ai percorsi esperienziali. Molte sono rimaste: la comunità dei soci è ciò che l'Istituto ha di più prezioso, e continua a crescere attraverso incontri, seminari e relazioni.</p>
       <p>Dal 2022 l'associazione è Ente del Terzo Settore.</p>
     </div>
   </div>

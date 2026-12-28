@@ -274,9 +274,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* ---------- revisione dicembre 2026 ---------- */
 /* hero home: logo intero al centro */
-.hero-centro{padding-block:clamp(64px,9vw,128px)}
+.hero-centro{padding-block:clamp(48px,6vw,88px)}
 .hero-centro__in{display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(22px,3vw,34px);max-width:960px}
-.hero-centro__logo{width:clamp(190px,24vw,270px);height:auto;display:block}
+.hero-centro__logo{width:clamp(280px,40vw,480px);max-width:100%;height:auto;display:block}
+.hero-centro__cit cite{font-style:normal}
 .hero-centro__cit{margin:0;display:grid;gap:14px;justify-items:center;padding-top:clamp(18px,2.6vw,30px);border-top:1px solid var(--oro);width:min(100%,760px)}
 .hero-centro__cit .cit{font-size:clamp(2rem,5.2vw,3.7rem);line-height:1.12;color:var(--oro)}
 .hero-centro__sotto{font-family:var(--serif);font-weight:300;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.35;max-width:36ch;color:var(--oro-testo)}
