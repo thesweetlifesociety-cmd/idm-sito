@@ -82,18 +82,19 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .testata__in{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:14px}
 .testata__logo{display:block;line-height:0}
 .testata__logo img{height:46px;width:auto;display:block}
-.nav{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px)}
-.nav a{font-family:var(--sans);font-weight:400;font-size:.9rem;text-decoration:none;color:var(--blu);padding:.3em 0;border-bottom:1px solid transparent}
+.nav{display:flex;align-items:center;gap:clamp(12px,1.5vw,22px)}
+.nav a.nav__cta{display:none}
+.nav a{font-family:var(--sans);font-weight:400;font-size:.86rem;white-space:nowrap;text-decoration:none;color:var(--blu);padding:.3em 0;border-bottom:1px solid transparent}
 .nav a:hover,.nav a[aria-current="page"]{border-bottom-color:var(--oro)}
 .nav a.nav__cta{font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;border:1px solid var(--blu);padding:.7em 1.1em}
 .nav a.nav__cta:hover{background:var(--blu);color:var(--carta)}
 .burger{display:none;background:none;border:1px solid var(--blu);color:var(--blu);font-family:var(--sans);font-weight:500;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;padding:.6em .9em;cursor:pointer}
-@media (max-width:860px){
+@media (max-width:1180px){
   .burger{display:inline-block}
   .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--oro);border-bottom:1px solid var(--blu);flex-direction:column;align-items:flex-start;gap:0;padding:12px var(--gutter-r) 28px var(--gutter-l)}
   .nav a{color:var(--blu)}
   .nav a:hover,.nav a[aria-current="page"]{border-bottom-color:var(--blu)}
-  .nav a.nav__cta{color:var(--oro);background:var(--blu);border-color:var(--blu)}
+  .nav a.nav__cta{display:inline-block;color:var(--oro);background:var(--blu);border-color:var(--blu)}
   .nav.aperto{display:flex}
   .nav a{padding:.85em 0;font-size:1.15rem;font-family:var(--serif);font-weight:300;width:100%;border-bottom:1px solid rgba(16,6,159,.3)}
   .nav a.nav__cta{margin-top:18px;width:auto;font-family:var(--sans);font-size:.78rem;padding:.9em 1.3em}
@@ -270,3 +271,61 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .piede a:hover{text-decoration:underline;text-underline-offset:3px}
 .piede__logo img{height:72px;width:auto;display:block;margin-bottom:18px}
 .piede__legale{margin-top:clamp(36px,5vw,56px);padding-top:18px;border-top:1px solid rgba(183,139,32,.45);font-family:var(--sans);font-weight:400;font-size:.76rem;line-height:1.7;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+/* ---------- revisione dicembre 2026 ---------- */
+/* hero home: logo intero al centro */
+.hero-centro{padding-block:clamp(64px,9vw,128px)}
+.hero-centro__in{display:flex;flex-direction:column;align-items:center;text-align:center;gap:clamp(22px,3vw,34px);max-width:960px}
+.hero-centro__logo{width:clamp(190px,24vw,270px);height:auto;display:block}
+.hero-centro__cit{margin:0;display:grid;gap:14px;justify-items:center;padding-top:clamp(18px,2.6vw,30px);border-top:1px solid var(--oro);width:min(100%,760px)}
+.hero-centro__cit .cit{font-size:clamp(2rem,5.2vw,3.7rem);line-height:1.12;color:var(--oro)}
+.hero-centro__sotto{font-family:var(--serif);font-weight:300;font-size:clamp(1.15rem,2vw,1.5rem);line-height:1.35;max-width:36ch;color:var(--oro-testo)}
+
+/* segnaposto foto */
+.foto-segnaposto{margin:0;aspect-ratio:4/5;max-width:100%;border:1px dashed var(--oro);background:var(--bianco);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px}
+.foto-segnaposto img{width:64px;height:auto;opacity:.75}
+.foto-segnaposto figcaption{font-family:var(--serif);font-size:1.25rem;line-height:1.3}
+.foto-segnaposto small{display:block;font-family:var(--sans);font-weight:500;text-transform:uppercase;letter-spacing:.28em;font-size:.66rem;color:var(--oro);margin-top:8px}
+@media (max-width:860px){.foto-segnaposto{aspect-ratio:3/2}}
+
+/* contatto segreteria nelle schede evento */
+.scheda__piede--info{flex-direction:column;align-items:flex-start;gap:4px;border-top:1px solid rgba(183,139,32,.5);padding-top:14px;font-size:.9rem}
+.occhiello--sezione{margin-top:30px;margin-bottom:12px;padding-top:14px;border-top:1px solid var(--oro)}
+
+/* quota più leggibile */
+.quota--grande .quota__lista li{font-size:clamp(1.1rem,1.6vw,1.3rem);padding:18px 0}
+.quota--grande .quota__nota{font-size:1.05rem}
+.quota--grande .quota__lista .occhiello,.quota--grande .quota__prezzo .occhiello{font-size:.82rem}
+.quota__lista a{color:inherit;text-underline-offset:3px}
+
+/* canali su quattro */
+.canali--4{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:600px){.canali--4{grid-template-columns:1fr}}
+.pagina--bianca .wrap > .canali--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.pagina--bianca .wrap > .canali--4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.pagina--bianca .wrap > .canali--4{grid-template-columns:1fr}}
+
+/* consiglio direttivo e staff */
+.staff{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:40px 28px}
+@media (max-width:1000px){.staff{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:600px){.staff{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 18px}}
+.persona{display:grid;gap:10px;align-content:start;min-width:0}
+.persona__foto{aspect-ratio:1;border-radius:50%;background:var(--carta);border:1px solid var(--oro);display:flex;align-items:center;justify-content:center;margin-bottom:6px;overflow:hidden}
+.persona__foto img{width:34%;height:auto;opacity:.7}
+.persona h3{font-family:var(--serif);font-weight:400;font-size:1.2rem;line-height:1.2}
+.persona p{font-size:.9rem;line-height:1.5}
+
+/* risorse gratuite */
+.risorsa{display:grid;gap:12px;align-content:start;min-width:0}
+.risorsa__media{aspect-ratio:16/9;background:var(--blu);position:relative;overflow:hidden;margin-bottom:6px}
+.risorsa__media img{position:absolute;left:0;top:0;height:100%;width:auto;max-width:none}
+.risorsa__stato{position:absolute;right:14px;bottom:12px;font-family:var(--sans);font-weight:500;text-transform:uppercase;letter-spacing:.24em;font-size:.62rem;color:var(--oro-testo);border:1px solid var(--oro-testo);padding:5px 9px}
+.risorsa h3{font-family:var(--serif);font-weight:400;font-size:1.35rem;line-height:1.2}
+
+/* piede: etichette ruolo */
+.piede__ruolo{display:block;font-family:var(--sans);font-weight:500;text-transform:uppercase;letter-spacing:.2em;font-size:.6rem;color:var(--oro);margin-bottom:2px}
+.piede .avviso{font-size:.72rem;padding:4px 8px}
+
+/* separa il footer da una sezione blu che lo precede */
+main > section.copertina:last-child + *, .copertina + .piede{border-top:1px solid rgba(183,139,32,.45)}
+.piede{border-top:1px solid rgba(183,139,32,.45)}
